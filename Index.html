@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Page Title</title>
+</head>
+<body>
+
+<h1>This is a Heading</h1>
+<p>This is a paragraph.</p>
+
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MOMOMIA | Love in Every Bite</title>
+<style>
+:root{--yellow:#ffd629;--red:#c51f16;--dark:#241b12;--cream:#fff9e8}
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:var(--cream);color:var(--dark)}
+header{background:var(--yellow);padding:15px 6%;display:flex;align-items:center;justify-content:space-between;gap:12px;position:sticky;top:0;z-index:10;box-shadow:0 3px 12px #0002}
+.logo{font-size:27px;font-weight:900;color:var(--red);letter-spacing:1px}
+.logo small{display:block;font-size:11px;color:#39220b;letter-spacing:2px}
+nav a{color:#321d0a;text-decoration:none;font-weight:bold;margin-left:16px}
+.hero{min-height:530px;padding:65px 7%;display:flex;align-items:center;justify-content:space-between;gap:35px;flex-wrap:wrap;background:linear-gradient(120deg,#ffda38,#ffb900)}
+.hero-text{max-width:530px}
+.hero h1{font-size:clamp(42px,7vw,76px);color:var(--red);margin:0 0 12px}
+.hero p{font-size:20px;line-height:1.6}
+.hero img{width:min(100%,440px);height:330px;object-fit:cover;border-radius:30px;box-shadow:0 15px 35px #71340055}
+.btn{display:inline-block;background:var(--red);color:white;padding:14px 24px;border-radius:30px;text-decoration:none;font-weight:bold;margin:8px 5px}
+.section{padding:55px 6%}
+.section h2{text-align:center;color:var(--red);font-size:35px;margin:0 0 10px}
+.sub{text-align:center;color:#705c42;margin-bottom:30px}
+.search{display:block;width:min(100%,500px);margin:20px auto;padding:14px 18px;border:2px solid #f1c52b;border-radius:25px;font-size:16px}
+.filters{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:20px 0 30px}
+.filters button{border:0;background:#ffe58a;padding:11px 17px;border-radius:22px;font-weight:bold;cursor:pointer}
+.filters button.active,.filters button:hover{background:var(--red);color:white}
+.menu-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.menu-card{background:white;border-radius:18px;padding:20px;box-shadow:0 5px 18px #0000000c;border:1px solid #f3e5c5}
+.menu-card h3{color:var(--red);font-size:22px;margin:0 0 14px;border-bottom:2px solid var(--yellow);padding-bottom:10px}
+.menu-item{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px dashed #eadfc9;font-size:14px}
+.menu-item:last-child{border:0}
+.item-name{font-weight:600}
+.price{white-space:nowrap;text-align:right;color:#a91b12;font-weight:bold}
+.price small{display:block;color:#8b775c;font-weight:normal;font-size:10px}
+.info{background:#fff0ad;text-align:center;padding:35px 15px}
+.info h2{color:var(--red)}
+.info p{line-height:1.6}
+footer{background:#241b12;color:white;text-align:center;padding:25px}
+.whatsapp{position:fixed;right:18px;bottom:18px;background:#20bd5a;color:white;padding:15px 19px;border-radius:35px;text-decoration:none;font-weight:bold;box-shadow:0 5px 18px #0003;z-index:20}
+#chat-toggle{position:fixed;left:18px;bottom:18px;background:var(--red);color:white;border:0;border-radius:50%;width:58px;height:58px;font-size:25px;cursor:pointer;z-index:30}
+#chatbox{display:none;position:fixed;left:15px;bottom:88px;width:min(340px,calc(100% - 30px));background:white;border-radius:18px;box-shadow:0 8px 35px #0004;z-index:30;overflow:hidden}
+.chat-head{background:var(--red);color:white;padding:15px;font-weight:bold}
+#chat-messages{height:270px;overflow:auto;padding:12px;font-size:14px}
+.msg{padding:10px 12px;border-radius:12px;margin:8px 0;max-width:90%;line-height:1.4;white-space:pre-line}
+.bot{background:#fff0b8}
+.user{background:#e4f7e9;margin-left:auto}
+.chat-input{display:flex;border-top:1px solid #eee}
+.chat-input input{min-width:0;flex:1;border:0;padding:13px;font-size:14px}
+.chat-input button{border:0;background:var(--red);color:white;padding:0 16px}
+@media(max-width:650px){
+header{padding:12px 4%;flex-wrap:wrap}
+nav{width:100%;display:flex;justify-content:center;gap:12px}
+nav a{margin:0;font-size:13px}
+.hero{padding:45px 6%;text-align:center;justify-content:center}
+.hero img{height:250px}
+.section{padding:40px 5%}
+}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="logo">MOMOMIA<small>LOVE IN EVERY BITE ❤️</small></div>
+ <nav>
+  <a href="#home">Home</a>
+  <a href="#menu">Menu</a>
+  <a href="#contact">Contact</a>
+ </nav>
+</header>
+
+<section class="hero" id="home">
+ <div class="hero-text">
+  <h1>Love in Every Bite!</h1>
+  <p>Fresh, delicious and irresistible vegetarian momos and more. Har bite mein taste, har moment mein happiness!</p>
+  <a class="btn" href="#menu">Explore Our Menu</a>
+  <a class="btn" href="https://wa.me/919467602346">Order Now</a>
+ </div>
+ <img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?w=900" alt="Delicious vegetarian momos">
+</section>
+
+<section class="section" id="menu">
+ <h2>Our Delicious Menu</h2>
+ <p class="sub">100% Vegetarian • Freshly Prepared • Full of Flavour</p>
+ <input class="search" id="search" placeholder="🔍 Search your favourite food..." oninput="renderMenu()">
+ <div class="filters" id="filters"></div>
+ <div class="menu-grid" id="menuGrid"></div>
+</section>
+
+<section class="info">
+ <h2>Visit MOMOMIA ❤️</h2>
+ <p>📍 Address: Krishna Colony Chowk, Bhiwani</p>
+ <p>🕚 Opening Hours: 11:00 AM – 11:00 PM</p>
+ <p>💚 100% Pure Vegetarian Food</p>
+ <p>🛵 Home Delivery Available</p>
+ <p>Order through Zomato and Swiggy</p>
+</section>
+
+<section class="section" id="contact">
+ <h2>Contact & Orders</h2>
+ <p class="sub">Craving something delicious? Place your order now!</p>
+ <div style="text-align:center">
+  <a class="btn" href="https://wa.me/919467602346?text=Hello%20MOMOMIA!%20I%20want%20to%20place%20an%20order." target="_blank">Order on WhatsApp</a>
+  <p>WhatsApp: 9467602346</p>
+  <p>📍 Krishna Colony Chowk, Bhiwani</p>
+  <p>🕚 11 AM to 11 PM</p>
+ </div>
+</section>
+
+<footer>
+ <h2>MOMOMIA ❤️</h2>
+ <p>Love in Every Bite</p>
+ <p>Pure Veg • Fresh Food • Great Taste</p>
+ <p>Krishna Colony Chowk, Bhiwani</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/919467602346?text=Hello%20MOMOMIA!%20I%20want%20to%20order." target="_blank">WhatsApp Order</a>
+
+<button id="chat-toggle" onclick="toggleChat()">💬</button>
+<div id="chatbox">
+ <div class="chat-head">MOMOMIA Assistant 🤖 <span style="float:right;cursor:pointer" onclick="toggleChat()">✕</span></div>
+ <div id="chat-messages">
+  <div class="msg bot">Namaste! Welcome to MOMOMIA ❤️
+I can help you with our menu, prices, pizza, home delivery, timings and location. Ask me anything!</div>
+ </div>
+ <div class="chat-input">
+  <input id="chat-input" placeholder="Ask me anything..." onkeydown="if(event.key==='Enter')sendMessage()">
+  <button onclick="sendMessage()">Send</button>
+ </div>
+</div>
+
+<script>
+const menu = [
+{category:"Steam Momo",items:[
+["Classic Veg Momo",60,110],["Darjeeling Momo",80,140],["Mushroom Momo",80,140],["Paneer Momo",80,140],["Cheese Momo",90,150],["Corn & Cheese Momo",100,160],["Paneer Tikka Momo",110,170]]},
+{category:"Kurkure Momo",items:[
+["Veg Kurkure Momo",80,130],["Mushroom Kurkure Momo",100,160],["Paneer Kurkure Momo",100,160],["Cheese Kurkure Momo",100,160],["Corn & Cheese Kurkure Momo",110,170],["Paneer Tikka Kurkure Momo",120,180]]},
+{category:"Pan Fried Momo",items:[
+["Veg Pan Fried Momo",80,130],["Mushroom Pan Fried Momo",100,160],["Paneer Pan Fried Momo",100,160],["Cheese Pan Fried Momo",100,160],["Corn & Cheese Pan Fried Momo",110,170],["Paneer Tikka Pan Fried Momo",120,170]]},
+{category:"Tandoori Momo",items:[
+["Veg Tandoori Momo",90,140],["Mushroom Tandoori Momo",110,170],["Paneer Tandoori Momo",110,170],["Cheese Tandoori Momo",110,170],["Corn & Cheese Tandoori Momo",120,180],["Paneer Tikka Tandoori Momo",130,190]]},
+{category:"Schezwan Momo",items:[
+["Veg Schezwan Momo",90,150],["Mushroom Schezwan Momo",100,160],["Paneer Schezwan Momo",100,160],["Cheese Schezwan Momo",100,160],["Corn & Cheese Schezwan Momo",110,170],["Paneer Tikka Schezwan Momo",120,180]]},
+{category:"Manchurian Momo",items:[
+["Veg Manchurian Momo",60,60],["Mushroom Manchurian Momo",80,80],["Paneer Manchurian Momo",80,80],["Cheese Manchurian Momo",80,80],["Corn & Cheese Manchurian Momo",90,90],["Paneer Tikka Manchurian Momo",100,100]]},
+{category:"Fried Momo",items:[
+["Veg Fried Momo",70,120],["Mushroom Fried Momo",90,150],["Paneer Fried Momo",90,150],["Cheese Fried Momo",90,150],["Corn & Cheese Fried Momo",100,160],["Paneer Tikka Fried Momo",110,170]]},
+{category:"Afghani Malai Momo",items:[
+["Veg Afghani Malai Momo",110,160],["Mushroom Afghani Momo",120,170],["Paneer Afghani Malai Momo",120,170],["Cheese Afghani Malai Momo",120,170],["Corn & Cheese Afghani Malai Momo",130,180],["Paneer Tikka Afghani Malai Momo",140,190]]},
+{category:"Chilli Garlic Momo",items:[
+["Veg Chilli Garlic Momo",110,160],["Mushroom Chilli Garlic Momo",120,170],["Paneer Chilli Garlic Momo",120,170],["Cheese Chilli Garlic Momo",120,170],["Corn & Cheese Chilli Garlic Momo",130,180],["Paneer Tikka Chilli Garlic Momo",140,190]]},
+{category:"Barbeque Momo",items:[
+["Veg Barbeque Momo",100,150],["Mushroom Barbeque Momo",110,160],["Paneer Barbeque Momo",110,160],["Cheese Barbeque Momo",110,160],["Corn & Cheese Barbeque Momo",120,170],["Paneer Tikka Barbeque Momo",130,180]]},
+{category:"Jhol Momo",items:[
+["Veg Jhol Momo",110,160],["Mushroom Jhol Momo",120,170],["Paneer Jhol Momo",120,170],["Cheese Jhol Momo",120,170],["Corn & Cheese Jhol Momo",130,180],["Paneer Tikka Jhol Momo",140,190]]},
+{category:"Starters",items:[["Honey Chilli Potato",130],["Crispy Chilli Potato",140]]},
+{category:"Soup",items:[["Tomato Soup",80],["Veg Manchow Soup",90],["Veg Sweet & Corn Soup",90],["Veg Hot and Sour Soup",100]]},
+{category:"Maggi",items:[["Masala Maggi",60],["Vegetable Maggi",70],["Masala Cheese Maggi",80]]},
+{category:"Pasta",items:[["Red Sauce Pasta",150],["White Sauce Pasta",170]]},
+{category:"Wraps",items:[["Onion & Capsicum Wrap",80],["Cheese Wrap",100],["Paneer Wrap",110]]},
+{category:"Bao",items:[["Veg Bao",80],["Paneer Bao",100]]},
+{category:"Fries",items:[["French Fries",70],["Masala French Fries",80],["Peri Peri French Fries",90]]},
+{category:"Pav Bhaji",items:[["Pav Bhaji",90],["Cheese Pav Bhaji",100]]},
+{category:"Gravy & Dry Items",items:[["Veg Manchurian",90,160],["Chilli Paneer",140,250]]}
+];
+
+let activeCategory="All";
+
+function renderFilters(){
+ const categories=["All",...menu.map(m=>m.category)];
+ document.getElementById("filters").innerHTML=categories.map(c=>
+ `<button class="${c===activeCategory?'active':''}" onclick="setCategory('${c}')">${c}</button>`
+ ).join("");
+}
+function setCategory(c){activeCategory=c;renderFilters();renderMenu()}
+function renderMenu(){
+ const q=document.getElementById("search").value.toLowerCase();
+ let html="";
+ menu.forEach(group=>{
+  if(activeCategory!=="All"&&group.category!==activeCategory)return;
+  const items=group.items.filter(item=>item[0].toLowerCase().includes(q));
+  if(!items.length)return;
+  html+=`<div class="menu-card"><h3>${group.category}</h3>`;
+  items.forEach(item=>{
+   const price=item.length===3
+   ?`<span class="price"><small>HALF / FULL</small>₹${item[1]} / ₹${item[2]}</span>`
+   :`<span class="price">₹${item[1]}</span>`;
+   html+=`<div class="menu-item"><span class="item-name">${item[0]}</span>${price}</div>`;
+  });
+  html+="</div>";
+ });
+ document.getElementById("menuGrid").innerHTML=html||"<p>No matching items found.</p>";
+}
+renderFilters();renderMenu();
+
+function toggleChat(){
+ const box=document.getElementById("chatbox");
+ box.style.display=box.style.display==="block"?"none":"block";
+}
+function addMessage(text,type){
+ const messages=document.getElementById("chat-messages");
+ const div=document.createElement("div");
+ div.className="msg "+type;
+ div.textContent=text;
+ messages.appendChild(div);
+ messages.scrollTop=messages.scrollHeight;
+}
+function sendMessage(){
+ const input=document.getElementById("chat-input");
+ const question=input.value.trim();
+ if(!question)return;
+ addMessage(question,"user");
+ input.value="";
+ const q=question.toLowerCase();
+ let answer="Thanks for contacting MOMOMIA! For more information or to order, WhatsApp us at 9467602346.";
+
+ if(/\b(hi|hello|hey|namaste)\b/.test(q)){
+  answer="Namaste! ❤️ Welcome to MOMOMIA. Ask me about our veg menu, prices, delivery, timings or location.";
+ }
+ else if(q.includes("pizza")){
+  answer="Sorry! 🍕 MOMOMIA does not serve pizza. We are famous for our delicious vegetarian momos and other tasty dishes!";
+ }
+ else if(q.includes("delivery")||q.includes("deliver")||q.includes("home delivery")){
+  answer="Yes! 🛵 Home delivery is available through Zomato and Swiggy. You can also contact us on WhatsApp: 9467602346.";
+ }
+ else if(q.includes("zomato")||q.includes("swiggy")){
+  answer="Yes! ❤️ You can order MOMOMIA food through Zomato and Swiggy.";
+ }
+ else if(q.includes("time")||q.includes("open")||q.includes("timing")||q.includes("close")){
+  answer="⏰ MOMOMIA is open every day from 11:00 AM to 11:00 PM.";
+ }
+ else if(q.includes("address")||q.includes("location")||q.includes("where")||q.includes("reach")){
+  answer="📍 MOMOMIA is located at Krishna Colony Chowk, Bhiwani, Haryana.";
+ }
+ else if(q.includes("pure veg")||q.includes("vegetarian")||q.includes("non veg")){
+  answer="💚 MOMOMIA is 100% PURE VEG. We do not serve any non-vegetarian food.";
+ }
+ else if(q.includes("whatsapp")||q.includes("phone")||q.includes("number")||q.includes("contact")){
+  answer="📱 WhatsApp us at 9467602346 to contact MOMOMIA or place an order.";
+ }
+ else if(q.includes("menu")||q.includes("price")||q.includes("momo")){
+  answer="😋 Our menu includes Steam, Kurkure, Pan Fried, Tandoori, Schezwan, Manchurian, Fried, Afghani Malai, Chilli Garlic, Barbeque and Jhol Momos, plus many more veg dishes. Search the menu on this page for prices!";
+ }
+ else {
+  const found=menu.flatMap(g=>g.items.map(i=>({name:i[0],prices:i.slice(1)})))
+   .find(i=>q.includes(i.name.toLowerCase()));
+  if(found){
+   answer=found.name+": "+(found.prices.length===2
+   ?"Half ₹"+found.prices[0]+" and Full ₹"+found.prices[1]
+   :"₹"+found.prices[0])+".";
+  }
+ }
+ setTimeout(()=>addMessage(answer,"bot"),250);
+}
+</script>
+</body>
+</html>
